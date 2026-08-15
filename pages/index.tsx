@@ -92,37 +92,43 @@ const EXPERIENCE = [
 
 const PROJECTS = [
   {
-    n: '01', title: 'AI Chatbot',
+    n: '01', title: 'The Docket',
+    desc: 'An AI-assisted job application pipeline: polls 300+ company career boards via six ATS APIs, scores every posting against a resume with a two-stage LLM pipeline, drafts tailored resumes and cover letters, and autofills applications — a human always clicks submit. NestJS engine, Next.js dashboard, deployed on Vercel with Turso and Clerk.',
+    stack: ['NestJS', 'Next.js', 'TypeScript', 'SQLite/Turso', 'Mistral AI', 'Playwright'],
+    live: 'https://job-pipeline-frontend.vercel.app/welcome',
+  },
+  {
+    n: '02', title: 'AI Chatbot',
     desc: 'An interactive chatbot powered by OpenAI for natural, seamless conversations — with secure auth and data integrity via Firebase Admin SDK, wrapped in a responsive UI.',
     stack: ['Next.js', 'TypeScript', 'OpenAI', 'Firebase', 'Tailwind CSS'],
     github: 'https://github.com/jharaghav32',
   },
   {
-    n: '02', title: 'Memories',
+    n: '03', title: 'Memories',
     desc: 'A full-stack CRUD app for personal memories with private, per-user access. Secure authentication with JWT and sensitive data encrypted using Bcrypt.js.',
     stack: ['React', 'Node.js', 'MongoDB', 'JWT'],
     github: 'https://github.com/jharaghav32/CloudMemories',
   },
   {
-    n: '03', title: 'MyVideo App',
+    n: '04', title: 'MyVideo App',
     desc: 'A YouTube-style video app — explore videos by category, views, comments and channels, with fast search powered by RapidAPI and a clean Material UI.',
     stack: ['React', 'Material UI', 'RapidAPI'],
     github: 'https://github.com/jharaghav32/MyVideoApp',
   },
   {
-    n: '04', title: 'CoinWorld',
+    n: '05', title: 'CoinWorld',
     desc: 'A crypto dashboard surfacing live prices, market caps and daily changes, with trending charts and curated crypto news from across the market.',
     stack: ['React', 'RapidAPI', 'Ant Design'],
     live: 'https://coinworld25.netlify.app/',
   },
   {
-    n: '05', title: 'YourNews',
+    n: '06', title: 'YourNews',
     desc: 'A category-wise news reader showing publish dates and detailed article views, powered by RapidAPI for fresh, real-time headlines.',
     stack: ['React', 'RapidAPI'],
     github: 'https://github.com/jharaghav32/YourNews',
   },
   {
-    n: '06', title: 'Loop',
+    n: '07', title: 'Loop',
     desc: 'Real-time tracking of student learning outcomes and academic progress, spanning both academic and co-curricular performance. Built for SIH.',
     stack: ['HTML', 'CSS', 'Bootstrap', 'JS'],
     github: 'https://github.com/jharaghav32/MAIT_SIH',
