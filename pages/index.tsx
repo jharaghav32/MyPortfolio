@@ -345,6 +345,7 @@ export default function Home() {
         />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="theme-color" content="#060912" />
+        <meta name="clave-site-verification" content="a5n0jgy4084t5405rj0t" />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
         <link rel="alternate icon" href="/favicon.ico" />
