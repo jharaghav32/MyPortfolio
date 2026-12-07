@@ -11,7 +11,7 @@ import { GrLinkedinOption } from 'react-icons/gr'
 import {
   SiLeetcode, SiGmail, SiCodechef, SiReact, SiNodedotjs, SiMongodb,
   SiJavascript, SiCplusplus, SiC, SiGit, SiTailwindcss, SiTypescript,
-  SiNextdotjs, SiNestjs, SiExpress, SiDocker, SiPostgresql,
+  SiNextdotjs, SiNestjs, SiExpress, SiDocker, SiPostgresql, SiFirefoxbrowser,
 } from 'react-icons/si'
 
 const display = Syne({ subsets: ['latin'], weight: ['600', '700', '800'], variable: '--font-syne' })
@@ -93,9 +93,10 @@ const EXPERIENCE = [
 const PROJECTS = [
   {
     n: '01', title: 'The Docket',
-    desc: 'An AI-assisted job application pipeline: polls 300+ company career boards via six ATS APIs, scores every posting against a resume with a two-stage LLM pipeline, drafts tailored resumes and cover letters, and autofills applications — a human always clicks submit. NestJS engine, Next.js dashboard, deployed on Vercel with Turso and Clerk.',
-    stack: ['NestJS', 'Next.js', 'TypeScript', 'SQLite/Turso', 'Mistral AI', 'Playwright'],
+    desc: 'An AI-assisted job application pipeline: watches ~300 company career boards through six ATS APIs, gives every posting a fit score against your resume with AI reading the freshest ones closely, finds roles from plain-English questions, drafts tailored resumes and cover letters, and autofills applications through its own Firefox add-on — a human always clicks submit. NestJS engine, Next.js dashboard on Vercel with Turso and Clerk.',
+    stack: ['NestJS', 'Next.js', 'TypeScript', 'SQLite/Turso', 'Gemini · Groq · Mistral', 'WebExtensions'],
     live: 'https://job-pipeline-frontend.vercel.app/welcome',
+    extension: 'https://addons.mozilla.org/firefox/addon/the-docket/',
   },
   {
     n: '02', title: 'AI Chatbot',
@@ -662,6 +663,11 @@ export default function Home() {
                       {p.github && (
                         <a href={p.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub repo" className="transition-colors hover:text-accent">
                           <FiGithub />
+                        </a>
+                      )}
+                      {p.extension && (
+                        <a href={p.extension} target="_blank" rel="noopener noreferrer" aria-label="Firefox add-on" title="Firefox add-on" className="transition-colors hover:text-accent">
+                          <SiFirefoxbrowser />
                         </a>
                       )}
                       {p.live && (
